@@ -1,0 +1,4 @@
+# Ganti DOMAIN-KAMU dengan domain asli sebelum diunggah.
+User-agent: *
+Allow: /
+Sitemap: https://DOMAIN-KAMU/sitemap.xml
